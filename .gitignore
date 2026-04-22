@@ -1,0 +1,11 @@
+.python312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+tmp*/
+
+# Keep the directory, ignore generated outputs.
+results/*
+!results/.gitkeep

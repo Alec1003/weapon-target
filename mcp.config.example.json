@@ -1,0 +1,24 @@
+﻿{
+  "mcpServers": {
+    "weapon-target-assignment-stdio": {
+      "command": "python",
+      "args": ["mcp_server.py", "--transport", "stdio"],
+      "cwd": "."
+    },
+    "weapon-target-assignment-http-local": {
+      "command": "python",
+      "args": [
+        "mcp_server.py",
+        "--transport",
+        "streamable-http",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--path",
+        "/mcp"
+      ],
+      "cwd": "."
+    }
+  }
+}
